@@ -2,7 +2,7 @@
 1) Launch Browser
 2) Open Dev Tools
 3) Navigate to Network Tab
-4) Login to Outlook
+4) Login to Outlook by navigating to outlook url
 5) Repro your scenario in Outlook Web
 6) Export har file from Devtools
 7) Navigate to console tab. Copy all the details into console log, and save to a text file
