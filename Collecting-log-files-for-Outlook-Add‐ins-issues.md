@@ -1,0 +1,21 @@
+## Outlook Web 
+1) Launch Browser
+2) Open Dev Tools
+3) Navigate to Network Tab
+4) Login to Outlook
+5) Repro your scenario
+6) Export har file
+7) Navigate to console tab. Copy all the details into console log, and save to a text file
+8) Send the har file, and console log along with other details
+
+## New Outlook on Windows
+1) Run the following command, which will open New Outlook along with Devtools
+`olk.exe -devtools`
+2) Navigate to Network Tab in Devtools
+3) In "New Outlook" Repro your scenario
+4) Export har file
+5) Navigate to console tab. Copy all the details into console log, and save to a text file
+6) Send the har file, and console log along with other details
+
+
+
