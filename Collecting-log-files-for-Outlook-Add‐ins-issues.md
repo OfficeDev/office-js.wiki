@@ -26,9 +26,9 @@
 5) Share the incident ID
 
 ## Outlook Mac
-1)Re-launch Outlook 
-2)Repro the issue
-3)Click on Help->Collect Diagnostics
+1) Re-launch Outlook
+2) Repro the issue
+3) Click on Help->Collect Diagnostics
 4) Share the incident ID
 
 
