@@ -17,5 +17,13 @@
 5) Navigate to console tab in dev tools window. Copy all the details into console log, and save to a text file
 6) Send the har file, and console log along with other details
 
+## Outlook Android and iOS
+1) Within Outlook for iOS and Android's settings, tap Help & Feedback.
+2) Tap Collect Diagnostics. Collect Diagnostics will capture data from Outlook for iOS and Android, Authenticator, and the Company Portal and upload all the relevant logs to Microsoft.
+3) Tap Get Started.
+4) Tap Upload Outlook Logs (iOS) or Collect Logs (Android).
+5) Share the incident ID
+
+
 
 
