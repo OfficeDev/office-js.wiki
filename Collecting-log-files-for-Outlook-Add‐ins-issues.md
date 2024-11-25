@@ -8,6 +8,8 @@
 7) Navigate to console tab. Copy all the details into console log, and save to a text file
 8) Send the har file, and console log along with other details.
 
+**Do not share your HAR files and logs on public forums. To share them for an issue on Github, please create a private repository and give access to exextoc for the same. Revoke permissions for the repository once your issue is addressed.**
+
 ## New Outlook on Windows
 1) Run the following command, which will open New Outlook along with Devtools
 `olk.exe -devtools`
@@ -15,7 +17,9 @@
 3) In "New Outlook" Repro your scenario
 4) Export har file from dev tools
 5) Navigate to console tab in dev tools window. Copy all the details into console log, and save to a text file
-6) Send the har file, and console log along with other details
+6) Send the har file, and console log along with other details.
+
+**Do not share your HAR files and logs on public forums. To share them for an issue on Github, please create a private repository and give access to exextoc for the same. Revoke permissions for the repository once your issue is addressed.**
 
 ## Outlook Android and iOS
 1) Repro the issue
