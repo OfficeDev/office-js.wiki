@@ -13,11 +13,13 @@
 ## New Outlook on Windows
 1) Run the following command, which will open New Outlook along with Devtools
 `olk.exe -devtools`
-2) Navigate to Network Tab in Devtools
-3) In "New Outlook" Repro your scenario
-4) Export har file from dev tools
-5) Navigate to console tab in dev tools window. Copy all the details into console log, and save to a text file
-6) Send the har file, and console log along with other details.
+2) Enable the following troubleshooting log setting from the new outlook
+![image](https://github.com/user-attachments/assets/8b61e879-5227-4cd0-8bad-c5a2bbf0885d)
+3) Navigate to Network Tab in Devtools
+4) In "New Outlook" Repro your scenario
+5) Export har file from dev tools
+6) Navigate to console tab in dev tools window. Copy all the details into console log, and save to a text file
+7) Send the har file, and console log along with other details.
 
 **Do not share your HAR files and logs on public forums. To share them for an issue on Github, please create a private repository and give access to exextoc for the same. Revoke permissions for the repository once your issue is addressed.**
 
