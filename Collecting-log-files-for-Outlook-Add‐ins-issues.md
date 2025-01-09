@@ -13,7 +13,7 @@
 ## New Outlook on Windows
 1) Run the following command, which will open New Outlook along with Devtools
 `olk.exe -devtools`
-2) Enable the following troubleshooting log setting from the new outlook
+2) Enable the troubleshooting log setting from the new outlook following the instructions in the snapshot:
 ![image](https://github.com/user-attachments/assets/8b61e879-5227-4cd0-8bad-c5a2bbf0885d)
 3) Navigate to Network Tab in Devtools
 4) In "New Outlook" Repro your scenario
