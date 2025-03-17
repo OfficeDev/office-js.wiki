@@ -1,5 +1,5 @@
 ## Outlook Web 
-1) Launch Browser, open Dev Tools 
+1) Launch Browser, open Dev Tools (Make sure Dev tools are opened before navigating to outlook url)
 2) Open URL [https://outlook.office.com/mail/inbox?enableTracing&track=*](https://outlook.office.com/mail/inbox?enableTracing&track=*)
 3) Navigate to Network Tab
 4) Login to Outlook by navigating to outlook url
