@@ -37,5 +37,18 @@
 3) Click on Help->Collect Diagnostics
 4) Share the incident ID
 
+## Classic Outlook
+### Automatically Gather and Send Diagnostic Logs
+1) Repro the issue
+2) Navigate to "Help" tab
+3) Click "Feedback" --> "Report a problem"
+4) In the text box, write "Classic Windows Desktop Outlook Add-ins Diagnostic #[Incident ID or Issue Number]"
+5) Hit “Submit” button at the bottom
+### Manually Gather and Send Diagnostic Logs
+1) Repro the issue
+2) Navigate to "Help" tab
+3) Click "Get Diagnostics"
+4) Read and accept the Privacy Statement
+5) Navigate to the downloaded diagnostic data and share with the team as instructed
 
-
+**Do not share these files on a public forum. To share them for an issue on Github, please create a private repository and give access to exextoc for the same. Revoke permissions for the repository once your issue is addressed.**
