@@ -4,9 +4,10 @@
 3) Navigate to Network Tab
 4) Login to Outlook by navigating to outlook url
 5) Repro your scenario in Outlook Web
-6) Export har file from Devtools
-7) Navigate to console tab. Copy all the details into console log, and save to a text file
-8) Send the har file, and console log along with other details.
+6) Go to "Help" -> "Get Diagnostics", and run "Send Diagnostics". Share the six digit alphanumeric code generated with us (this can be shared publicly).
+7) Export har file from Devtools
+8) Navigate to console tab. Copy all the details into console log, and save to a text file
+9) Share the six digit alphanumeric key and send the har file, and console log along with other details.
 
 **Do not share your HAR files and logs on public forums. To share them for an issue on Github, please create a private repository and give access to exextoc for the same. Revoke permissions for the repository once your issue is addressed.**
 
@@ -17,9 +18,10 @@
 ![image](https://github.com/user-attachments/assets/8b61e879-5227-4cd0-8bad-c5a2bbf0885d)
 3) Navigate to Network Tab in Devtools
 4) In "New Outlook" Repro your scenario
-5) Export har file from dev tools
-6) Navigate to console tab in dev tools window. Copy all the details into console log, and save to a text file
-7) Send the har file, and console log along with other details.
+5) Go to "Help" -> "Get Diagnostics", and run "Send Diagnostics". Share the six digit alphanumeric code generated with us (this can be shared publicly).
+6) Export har file from dev tools
+7) Navigate to console tab in dev tools window. Copy all the details into console log, and save to a text file
+8) Share the six digit alphanumeric key and send the har file, and console log along with other details.
 
 **Do not share your HAR files and logs on public forums. To share them for an issue on Github, please create a private repository and give access to exextoc for the same. Revoke permissions for the repository once your issue is addressed.**
 
