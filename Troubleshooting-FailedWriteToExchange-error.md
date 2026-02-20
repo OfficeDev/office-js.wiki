@@ -1,5 +1,3 @@
-# Troubleshooting FailedWriteToExchange error
-
 ## Issue
 
 - IT admins encounter `"ResponseResult":"FailedWriteToExchange"` errors when attempting to centrally deploy an XML Office add‑in.
